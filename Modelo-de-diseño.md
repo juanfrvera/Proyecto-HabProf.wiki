@@ -1,1 +1,1 @@
-![Diagrama de clases de diseño](https://drive.google.com/uc?id=1q2Up9-TZIUt5ZEfHC6S8SINWTt5M6IZu)
+![Diagrama de clases de diseño](https://drive.google.com/uc?id=18vYTnDFcNrTTKbxYsyXhH5uYPwmu-xBC)
